@@ -3,6 +3,8 @@
 
 This document shows how Python fits into the web. It presents some ways to integrate Python with a web server, and general practices useful for developing web sites.
 
+[Python Web Programming](https://wiki.python.org/moin/WebProgramming)
+
 ## plotly - [library for Python](https://plot.ly/python/)
 Community plan - Open-source (MIT) & free forever
 
