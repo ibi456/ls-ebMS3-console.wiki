@@ -14,3 +14,8 @@ Dropped Pure Server Side Web Framework- coz it is an overkill as we are not deve
 Decided to go with REST API backend with a front end framework- to get the console up and running asap<br>
 
 
+##Thursday
+Seting up virtual machines<br>
+Exploring ReactJS- learning the architecture for client side <br>
+Exploring Python for backend database integration<br>
+
