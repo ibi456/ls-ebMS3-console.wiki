@@ -15,7 +15,12 @@ Decided to go with REST API backend with a front end framework- to get the conso
 
 
 ##Thursday
-Seting up virtual machines<br>
+Setting up virtual machines<br>
 Exploring ReactJS- learning the architecture for client side <br>
 Exploring Python for backend database integration<br>
+
+##Friday
+Setting up work environment
+
+
 
